@@ -1,0 +1,151 @@
+:root {
+    --cor-principal: #018333;
+    --cor-secundaria: #016226;
+    --cor-fundo: #f3f4f6;
+    --cor-texto: #1f2937;
+    --cor-borda: #d1d5db;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    /* Mais estreito que o cadastro, ideal para login */
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border-top: 6px solid var(--cor-principal);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--cor-principal);
+    font-size: 2rem;
+    margin: 0 0 10px 0;
+}
+
+.form-header p {
+    color: #6b7280;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    background-color: #f9fafb;
+    color: #111827;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 4px rgba(1, 131, 51, 0.15);
+}
+
+.esqueceu-senha {
+    display: block;
+    text-align: right;
+    font-size: 0.85rem;
+    color: var(--cor-principal);
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.esqueceu-senha:hover {
+    text-decoration: underline;
+}
+
+button[type="submit"] {
+    background-color: var(--cor-principal);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--cor-secundaria);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(1, 131, 51, 0.2);
+}
+
+.links-rodape {
+    text-align: center;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links-rodape p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+.links-rodape a {
+    color: var(--cor-principal);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.links-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* Alerta de Erro do Django */
+.alert-error {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #f87171;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    text-align: center;
+}

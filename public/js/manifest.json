@@ -1,0 +1,57 @@
+{
+    "id": "/hub/",
+    "nav_title": "Clube do Servidor",
+    "name": "Clube do Servidor",
+    "short_name": "Clube Servidor",
+    "description": "Aplicativo oficial do Clube do Servidor. Descontos e vantagens exclusivas para servidores de Caruaru.",
+    "start_url": "/hub/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#018333",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/static/img/logo-clube.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/img/logo-clube.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Nova Compra",
+            "short_name": "Comprar",
+            "description": "Registrar uma nova compra no caixa",
+            "url": "/registrar-compra/",
+            "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/1170/1170678.png", "sizes": "512x512", "type": "image/png" }]
+        },
+        {
+            "name": "Validar Venda",
+            "short_name": "Validar",
+            "description": "Área do lojista para escanear QR Code",
+            "url": "/venda/leitor/",
+            "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/685/685655.png", "sizes": "512x512", "type": "image/png" }]
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "https://placehold.co/1080x1920/0f172a/FFF/png?text=App+Mobile",
+            "sizes": "1080x1920",
+            "type": "image/png",
+            "form_factor": "narrow"
+        },
+        {
+            "src": "https://placehold.co/1920x1080/018333/FFF/png?text=Painel+Desktop",
+            "sizes": "1920x1080",
+            "type": "image/png",
+            "form_factor": "wide"
+        }
+    ]
+}
